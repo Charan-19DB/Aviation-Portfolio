@@ -157,7 +157,7 @@ export const portfolioData = {
     leetcode: "https://leetcode.com/u/Charan_DB/",
     email: "csrkurupudi2005@gmail.com",
     phone: "+91 6300016339",
-    resume: "#",
+    resume: "/ResumeC.pdf",
     formspreeId: "xeedwlwa"
   }
 };

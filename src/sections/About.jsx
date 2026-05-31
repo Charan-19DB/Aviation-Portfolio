@@ -181,6 +181,7 @@ export default function About() {
           <div className="flex justify-end">
             <a 
               href={portfolioData.socials.resume} 
+              download="Charan_Kurupudi_Resume.pdf"
               className="flex items-center gap-2 font-mono text-xs font-bold bg-slate-900 hover:bg-slate-850 border border-slate-800 hover:border-aviation-cyan/35 text-aviation-cyan text-glow-cyan py-4 px-6 rounded-lg transition-all"
             >
               <Download className="w-4 h-4 animate-bounce" />
